@@ -1,0 +1,3 @@
+(executable
+ (name eio)
+ (libraries dream eio_main lwt_eio))
